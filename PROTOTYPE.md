@@ -14,4 +14,4 @@ This API is able to perform searches for movies based on their titles. The summa
 * Plot summary
 * Reviews
 
-This code is deployed via Heroku and can be found here: https://andrew-stam-final-project.herokuapp.com/
+This code is deployed via Heroku and can be found here: http://andrew-stam-final-project.herokuapp.com/
